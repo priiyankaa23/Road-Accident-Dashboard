@@ -4,7 +4,7 @@ An interactive Excel dashboard built to analyze road accident data and identify 
 
 ## Dashboard Preview
 
-"C:\Users\PMEDA\OneDrive - Xylem Inc\Desktop\Excel\Road Accident Dashboard.png"
+https://github.com/priiyankaa23/Road-Accident-Dashboard/blob/main/images/Road%20Accident%20Dashboard.png
 
 ---
 
